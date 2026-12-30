@@ -1,6 +1,6 @@
 # Sakura Wars 3: Is Paris Burning? — English translation (Dreamcast)
 
-A fan translation of *Sakura Taisen 3: Paris wa Moeteiru ka* (Sega / Red / Overworks, Dreamcast, 2001), サクラ大戦3 ～巴里は燃えているか～. **Version 1.0**, 3 discs.
+A fan translation of *Sakura Taisen 3: Paris wa Moeteiru ka* (Sega / Red / Overworks, Dreamcast, 2001), サクラ大戦3 ～巴里は燃えているか～. **Version 1.1**, 3 discs.
 
 Ogami is sent to Paris to lead the new Paris Combat Revue: Erica Fontaine, Glycine Bleumer, Coquelicot, Lobelia Carlini and Hanabi Kitaoji.
 
@@ -33,9 +33,9 @@ You need your own copy of the game as GDI. On each disc only the last data track
 
 | track03.bin | Japanese SHA-1 | patched SHA-1 |
 |---|---|---|
-| Disc 1 | `9fcfc0952d29b18f7442ca2b3549a04a029b4774` | `9cbaefc005fa0a373be69c44361a99a43a46d4df` |
-| Disc 2 | `f9f87d2a471ee7f6eed57040b78457e45b50ced2` | `922621146ee400d6d1f25fed4226aaf1f4675234` |
-| Disc 3 | `50a1e6697b96c9038b593a34b4fa8b02ea0b383d` | `3253470f3facdc0081e7d2cbe5ec705a79c4173b` |
+| Disc 1 | `9fcfc0952d29b18f7442ca2b3549a04a029b4774` | `5083726c09ed38c02523405089c19e44a2b63a19` |
+| Disc 2 | `f9f87d2a471ee7f6eed57040b78457e45b50ced2` | `32e7f2af1856d28357c4d846298c86f22ef2c311` |
+| Disc 3 | `50a1e6697b96c9038b593a34b4fa8b02ea0b383d` | `a6302c714770a3c67edba3cede5db18e9c50ff3b` |
 
 Download the zip from the [Releases page](https://github.com/second-save/sakura-wars-3-en/releases/latest) and apply it with [xdelta3](https://github.com/jmacd/xdelta) or [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher):
 
